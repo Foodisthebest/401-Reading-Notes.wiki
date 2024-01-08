@@ -29,3 +29,7 @@ _**How would your explain the three levels of the SOC2 pyramid in an analogy you
 **Videos**
 
 [Security Audits - CompTIA Security+ SY0-401: 2.3](https://www.youtube.com/watch?v=FrzpyLZYKxo&ab_channel=ProfessorMesser)
+
+### Things I Want to Know More About
+
+Why isn't the government involved in SOC2 Compliance? On one hand I'm glad it's not because that gives more privacy and confidentiality in a way, but at the time same, this is PII and people's social security numbers have been stolen and their names used illegally. PII is a governmental responsibility, and these corporations have clearly demonstrated that they feel they're above the law in protecting people's information. They offer no compensation when people get houses or cars taken out under their names, despite most of these data breaches happening to multi-billion companies. 
