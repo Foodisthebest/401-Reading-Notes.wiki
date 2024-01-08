@@ -19,7 +19,7 @@ _**What are the five SOC2 Trust Principles?**_
 5. Privacy
 
 _**How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?**_
--The **top level** is **_Proof_** that you documented everything. It's the cheese on top. The **middle level** is *_How_* you did everything; how will you eat these nachos? The **base level** is **_What_** you did; what type of meat (or lack of) you're eating would be the base of the nachos.
+- The **top level** is **_Proof_** that you documented everything. It's the cheese on top. The **middle level** is *_How_* you did everything; how will you eat these nachos? The **base level** is **_What_** you did; what type of meat (or lack of) you're eating would be the base of the nachos.
 
 
 ## Additional Materials
