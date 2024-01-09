@@ -30,3 +30,7 @@ _**What are the control plane and data plane responsible for in container abstra
 
 _**Where does AWS Lambda fall in the layers of abstraction and what makes it so special?**_
 - Lambda is the fourth level of abstraction and the special thing about it is that its event-driven model that allows it to run code at scale.
+
+### Things I Want To Know More About
+
+Who is actually expressing concern about the over-reliance on cloud technology? Also, why do IoT devices REQUIRE you to connect to their cloud service when they can easily allow you to use your own server or storage device? They know there's no inherent security because they sell your personal information to the government, and willingly hand over information to police that actually require search warrants. Why are people in the tech space selling out to governmental agencies so easily? 
