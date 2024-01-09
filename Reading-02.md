@@ -2,8 +2,8 @@
 
 Below you will find reading materials and additional resources that support today’s topic and the upcoming lecture.
 
-Review the Submission Instructions for guidance on completing and submitting this assignment.
-
+- This topic relates to GRC principals, especially with how data is stored, used, and protected.
+ 
 **Reading**
 
 [AWS Architecture Blog - Compute Abstractions on AWS: A Visual Story](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/)
