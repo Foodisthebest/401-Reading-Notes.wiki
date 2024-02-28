@@ -9,7 +9,7 @@ Review the Submission Instructions for guidance on completing and submitting thi
 [Getting Started with Zed Attack Proxy](https://www.zaproxy.org/getting-started/)
 
 **What are the three common stages of the Penetration Testing process and what tasks are performed at each one?**_
-
+* Explore, Attack, Report. Tasks performed:
 
 
 _**Explain a “main-in-the-middle proxy” in non-technical terms.**_
